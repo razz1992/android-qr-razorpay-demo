@@ -1,0 +1,17 @@
+{
+  "name": "payment-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Starter Node.js backend for testing Razorpay Test Mode order -> QR/link -> webhook -> reconciliation -> refund pipeline.",
+  "scripts": {
+    "start": "node --env-file=.env src/server.js",
+    "dev": "node --watch --env-file=.env src/server.js",
+    "seed-admin": "node --env-file=.env src/seed-admin.js",
+    "test": "node --test",
+    "tunnel": "cloudflared tunnel --url http://localhost:9968"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
